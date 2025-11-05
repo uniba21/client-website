@@ -1,0 +1,356 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Watch Collection</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="css/women.css">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/checkout.css">
+</head>
+<script>
+function setCheckout(productName, productPrice) {
+  // Save product data to browser storage
+  localStorage.setItem("checkoutProduct", JSON.stringify({
+    name: productName,
+    price: productPrice
+  }));
+}
+</script>
+
+<body>
+<!-- NAVBAR -->
+  <nav class="navbar navbar-expand-lg navbar-light bg-white shadow-sm py-2">
+    <div class="container">
+      <!-- Brand / Logo -->
+      <a class="navbar-brand d-flex align-items-center gap-2" href="#">
+                <img src="https://www.creativefabrica.com/wp-content/uploads/2022/06/22/1655890122/WW-Logo-black-version-580x386.jpg" alt="Logo" class="brand-logo" />
+        <span class="brand-text">WatchWave</span>
+      </a>
+
+      <!-- Toggler -->
+      <button class="navbar-toggler border-0" type="button" data-bs-toggle="collapse" data-bs-target="#mainNav"
+        aria-controls="mainNav" aria-expanded="false" aria-label="Toggle navigation">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+
+      <!-- Nav items -->
+      <div class="collapse navbar-collapse" id="mainNav">
+        <ul class="navbar-nav ms-auto align-items-lg-center">
+          <li class="nav-item">
+            <a class="nav-link px-3" href="index.html">Home</a>
+          </li>
+
+        
+
+          <li class="nav-item dropdown">
+            <a class="nav-link dropdown-toggle px-3" href="categories.html" id="categoriesDropdown" role="button" data-bs-toggle="dropdown"
+              aria-expanded="false">
+              Categories
+            </a>
+            <ul class="dropdown-menu dropdown-menu-end" aria-labelledby="categoriesDropdown">
+              <li><a class="dropdown-item" href="menwatches.html">Men's Watches</a></li>
+              <li><a class="dropdown-item" href="women.html">Women's Watches</a></li>
+              </ul>
+          </li>
+
+          <li class="nav-item">
+            <a class="nav-link px-3" href="about.html">About</a>
+          </li>
+
+             <li class="nav-item">
+            <a class="nav-link px-3" href="Faqs.html">FaQs</a>
+          </li>
+
+          <li class="nav-item">
+            <a class="nav-link px-3" href="contact.html">Contact</a>
+          </li>
+
+        
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+<img class="clickrows" src="https://www.houseofwatches.co.uk/media/amasty/blog/cache/B/e/1010/486/Best_Watches_for_Women_-_Our_10_Favourite_Timepieces_for_Every_Budget.jpg" class="img-fluid w-100"style="height: 450px" alt="...">
+  <!-- WOMEN's SELECTION -->
+<section class="container text-center gy-4 gx-4">
+  <h2 class="men1 fw-bold mb-4">WOMEN's SELECTION</h2>
+  <div class="men-watch"><h2 class="mb-5 mt-3">OMEGA WATCHES</h2></div>
+
+  <div class="row justify-content-center gy-4">
+
+    <div class=" box col-md-3">
+      <div class="watch-card">
+        <img src="https://www.omegawatches.com/media/catalog/product/o/m/omega-speedmaster-38-co-axial-chronometer-chronograph-38-mm-32430385006001-6d86c2.png?w=700" class="img-fluid" alt="Watch 1">
+        <h5 class="mt-3">Speedmaster 38</h5>
+        <p>Women's Stainless Steel</p>
+        <p class="price">₹13,999</p>
+        <a href="checkout.html" class="btn btn-outline-dark btn-sm" onclick="setCheckout('Speedmaster 38',13999)">Order Now</a>
+      </div>
+    </div>
+
+    <div class=" box col-md-3">
+      <div class="watch-card">
+        <img src="https://www.omegawatches.com/media/catalog/product/o/m/omega-seamaster-aqua-terra-shades-co-axial-master-chronometer-34-mm-22020342010002-8d47b9.png?w=420" class="img-fluid" alt="Watch 2">
+        <h5 class="mt-3">Aqua Terra Shades</h5>
+        <p>Women's Stainless Steel</p>
+        <p class="price">₹14,999</p>
+        <a href="checkout.html" class="btn btn-outline-dark btn-sm" onclick="setCheckout('Aqua Terra Shades',14999)">Order Now</a>
+      </div>
+    </div>
+
+    <div class=" box col-md-3">
+      <div class="watch-card">
+        <img src="https://www.omegawatches.com/media/catalog/product/o/m/omega-seamaster-aqua-terra-shades-co-axial-master-chronometer-34-mm-22010342010001-4ea479.png?w=700" class="img-fluid" alt="Watch 3">
+        <h5 class="mt-3">Aqua Terra Shades</h5>
+        <p>Women's Stainless Steel</p>
+        <p class="price">₹15,999</p>
+        <a href="checkout.html" class="btn btn-outline-dark btn-sm" onclick="setCheckout('Aqua Terra Shades',15999)">Order Now</a>
+      </div>
+    </div>
+
+    <div class="img1 col-md-3">
+      <img height="380px" width="400px" src="watch images/women.jpg" alt="">
+    </div>
+  </div>
+</section>
+
+<!-- SVESTON WATCH -->
+<section class="container text-center gy-4 gx-4">
+  <div class="men2"><h2 class=" fw-bold mb-5 mt-3">SVESTON WATCH</h2></div>
+  <div class="row justify-content-center gy-4">
+
+    <div class=" box col-md-3">
+      <div class="watch-card">
+        <img src="https://cdn.shopify.com/s/files/1/0003/5815/4293/files/SV-19016_Cam001_F1.png?v=1756900307" class="img-fluid" alt="Watch 1">
+        <h5 class="mt-3">Omega</h5>
+        <p>Women's Stainless Steel</p>
+        <p class="price">₹17,999</p>
+        <a href="checkout.html" class="btn btn-outline-dark btn-sm" onclick="setCheckout('Omega',17999)">Order Now</a>
+      </div>
+    </div>
+
+    <div class=" box col-md-3">
+      <div class="watch-card">
+        <img src="https://cdn.shopify.com/s/files/1/0003/5815/4293/files/SV-10059_Cam001_M22.png?v=1758809725" class="img-fluid" alt="Watch 1">
+        <h5 class="mt-3">Amore</h5>
+        <p>Women's Stainless Steel</p>
+        <p class="price">₹18,999</p>
+        <a href="checkout.html" class="btn btn-outline-dark btn-sm" onclick="setCheckout('Amore',18999)">Order Now</a>
+      </div>
+    </div>
+
+    <div class=" box col-md-3">
+      <div class="watch-card">
+        <img src="https://cdn.shopify.com/s/files/1/0003/5815/4293/files/SV-19031_Cam001_F34_90a66309-0536-4c77-9f04-31b8c96d6d0d.webp?v=1756889991" class="img-fluid" alt="Watch 2">
+        <h5 class="mt-3">Schuyler</h5>
+        <p>Women's Stainless Steel</p>
+        <p class="price">₹19,999</p>
+        <a href="checkout.html" class="btn btn-outline-dark btn-sm" onclick="setCheckout('Schuyler',19999)">Order Now</a>
+      </div>
+    </div>
+
+    <div class=" box col-md-3">
+      <div class="watch-card">
+        <img src="https://cdn.shopify.com/s/files/1/0003/5815/4293/files/SV-6342_Cam001_F12.png?v=1756900415" class="img-fluid" alt="Watch 3">
+        <h5 class="mt-3">Sequoia</h5>
+        <p>Women's Bracelet</p>
+        <p class="price">₹11,999</p>
+        <a href="checkout.html" class="btn btn-outline-dark btn-sm" onclick="setCheckout('Sequoia',11999)">Order Now</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ROYAL WATCH -->
+<section class="container text-center gy-4 gx-4">
+  <div class="men2"><h2 class=" fw-bold mb-5 mt-3">ROYAL WATCH</h2></div>
+  <div class="row justify-content-center gy-4">
+
+    <div class=" box col-md-3">
+      <div class="watch-card">
+        <img src="https://royalwrist.pk/wp-content/uploads/2025/09/1-86.png" class="img-fluid" alt="Watch 1">
+        <h5 class="mt-3">Fossil</h5>
+        <p>Women's Stainless Steel</p>
+        <p class="price">₹10,999</p>
+        <a href="checkout.html" class="btn btn-outline-dark btn-sm" onclick="setCheckout('Fossil',10999)">Order Now</a>
+      </div>
+    </div>
+
+    <div class=" box col-md-3">
+      <div class="watch-card">
+        <img src="https://royalwrist.pk/wp-content/uploads/2025/03/1-23.jpg" class="img-fluid" alt="Watch 1">
+        <h5 class="mt-3">Michael Kors</h5>
+        <p>Women's Stainless Steel</p>
+        <p class="price">₹11,999</p>
+        <a href="checkout.html" class="btn btn-outline-dark btn-sm" onclick="setCheckout('Michael Kors',11999)">Order Now</a>
+      </div>
+    </div>
+
+    <div class=" box col-md-3">
+      <div class="watch-card">
+        <img src="https://royalwrist.pk/wp-content/uploads/2021/09/MK5055update.jpg" class="img-fluid" alt="Watch 2">
+        <h5 class="mt-3">Michael Kors</h5>
+        <p>Women's Stainless Steel</p>
+        <p class="price">₹15,999</p>
+        <a href="checkout.html" class="btn btn-outline-dark btn-sm" onclick="setCheckout('Michael Kors',15999)">Order Now</a>
+      </div>
+    </div>
+
+    <div class=" box col-md-3">
+      <div class="watch-card">
+        <img src="https://royalwrist.pk/wp-content/smush-webp/2024/09/1-78-600x600.jpg.webp" class="img-fluid" alt="Watch 3">
+        <h5 class="mt-3">Versace</h5>
+        <p>Women's Stainless Steel</p>
+        <p class="price">₹18,999</p>
+        <a href="checkout.html" class="btn btn-outline-dark btn-sm" onclick="setCheckout('Versace',18999)">Order Now</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- TISSOT WATCH -->
+<section class="container text-center gy-4 gx-4">
+  <div class="men2"><h2 class=" fw-bold mb-5 mt-3">TISSOT WATCH</h2></div>
+  <div class="row justify-content-center gy-4">
+
+    <div class=" box col-md-3">
+      <div class="watch-card">
+        <img src="https://www.tissotwatches.com/dw/image/v2/BKKD_PRD/on/demandware.static/-/Sites-Tissot-Catalogue/default/dw9824ee49/product-pictures/81d2eccd-1102-4c79-9515-447b0baa4f70_T151-822-11-031-00_Shadow.png" class="img-fluid" alt="Watch 1">
+        <h5 class="mt-3">Tissot PRC 100 Solar 34mm</h5>
+        <p>Women's Stainless Steel</p>
+        <p class="price">₹22,999</p>
+        <a href="checkout.html" class="btn btn-outline-dark btn-sm" onclick="setCheckout('Tissot PRC 100 Solar 34mm',22999)">Order Now</a>
+      </div>
+    </div>
+
+    <div class=" box col-md-3">
+      <div class="watch-card">
+        <img src="https://www.tissotwatches.com/dw/image/v2/BKKD_PRD/on/demandware.static/-/Sites-Tissot-Catalogue/default/dw1f7fcd41/product-pictures/a9c2be8b-00f2-4c8c-82f5-b5b8472ec354_T151-822-33-021-00_Shadow.png" class="img-fluid" alt="Watch 1">
+        <h5 class="mt-3">Tissot PRC 100 Solar 34mm</h5>
+        <p>Women's Stainless Steel</p>
+        <p class="price">₹19,999</p>
+        <a href="checkout.html" class="btn btn-outline-dark btn-sm" onclick="setCheckout('Tissot PRC 100 Solar 34mm',19999)">Order Now</a>
+      </div>
+    </div>
+
+    <div class=" box col-md-3">
+      <div class="watch-card">
+        <img src="https://www.tissotwatches.com/dw/image/v2/BKKD_PRD/on/demandware.static/-/Sites-Tissot-Catalogue/default/dw9d86779f/product-pictures/59ba9e2e-1b15-4c44-b460-585ecacf6c48_T160-110-11-043-00_shadow.png" class="img-fluid" alt="Watch 2">
+        <h5 class="mt-3">Tissot SRVbr 30mm</h5>
+        <p>Women's Stainless Steel</p>
+        <p class="price">₹27,999</p>
+        <a href="checkout.html" class="btn btn-outline-dark btn-sm" onclick="setCheckout('Tissot SRVbr 30mm',27999)">Order Now</a>
+      </div>
+    </div>
+
+    <div class=" box col-md-3">
+      <div class="watch-card">
+        <img src="https://www.tissotwatches.com/dw/image/v2/BKKD_PRD/on/demandware.static/-/Sites-Tissot-Catalogue/default/dw28441228/product-pictures/556737b9-7bb3-46cc-9f56-71cbd2f20129_T006-207-11-096-00_Shadow.png" class="img-fluid" alt="Watch 3">
+        <h5 class="mt-3">Tissot Le Locle 29mm</h5>
+        <p>Women's Stainless Steel</p>
+        <p class="price">₹22,999</p>
+        <a href="checkout.html" class="btn btn-outline-dark btn-sm" onclick="setCheckout('Tissot Le Locle 29mm',22999)">Order Now</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<script>
+  function setCheckout(name, price){
+    localStorage.setItem('watchName', name);
+    localStorage.setItem('watchPrice', price);
+  }
+</script>
+
+      
+<!-- Script link -->
+<script src="app.js"></script>
+
+  
+<!-- footer -->
+
+
+<footer class="site-footer">
+    <div class="footer-container">
+
+        <!-- Column 1: Top Brands -->
+        <div class="footer-column">
+           <h3>Top Brands</h3>
+            <ul>
+                <li><a href="#">Kenneth Cole</a></li>
+                <li><a href="#">Tommy Hilfiger</a></li>
+                <li><a href="#">Emporio Armani</a></li>
+                <li><a href="#">Fossil</a></li>
+                <li><a href="#">Michael Kors</a></li>
+                <li><a href="#">Coach New York</a></li>
+                <li><a href="#">Ferrari</a></li>
+                <li><a href="#">Ted Baker</a></li>
+                <li><a href="#">See All Brands</a></li>
+            </ul>
+        </div>
+
+        <!-- Column 2: Quick Links -->
+        <div class="footer-column">
+            <h3>Quick Links</h3>
+            <ul>
+                <li><a href="#">FAQ's</a></li>
+                <li><a href="#">Shop</a></li>
+                <li><a href="#">About</a></li>
+                <li><a href="#">Contact</a></li>
+                <li><a href="#">Privacy Policy</a></li>
+                <li><a href="#">Warranty Policy</a></li>
+                <li><a href="#">Track your order</a></li>
+                <li><a href="#">Terms & Conditions</a></li>
+                <li><a href="#">Returns & Exchanges Policy</a></li>
+            </ul>
+        </div>
+
+        <!-- Column 3: Signup for Newsletter -->
+        <div class="footer-column">
+            <h3>Signup for Newsletter</h3>
+            <form class="newsletter-form">
+                <input type="email" placeholder="Email Address" required>
+                <input type="text" placeholder="Full Name" required>
+                <button type="submit">SIGN UP</button>
+            </form>
+        </div>
+
+        <!-- Column 4: Contact Info -->
+        <div class="footer-column">
+            <h3>Contact Info!</h3>
+            <p><strong>Mobile:</strong> +1 (555) 123-4567<br>+1 (555) 987-6543</p>
+            <p><strong>Email:</strong> info@watchwave.pk</p>
+            <p><strong>Address:</strong>123 Business Avenue, Suite 100<br>New York, NY 10001</p>
+        </div>
+
+    </div>
+
+    <!-- Bottom Bar -->
+    <div class="footer-bottom">
+        <div class="whatsapp-icon">
+       <a href="https://www.whatsapp.com"><img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS_j6zKHu8BEYzvw9sK3O5kVj2jE5xA0NNdYw&s" alt="whatsapp-icon"></a>
+        </div>
+        <div class="copyright">
+            &copy; Copyright <strong>Watch Wave</strong> 2025 All Rights Reserved.
+        </div>
+        <div class="privacy-link">
+            <a href="#">Privacy & Terms</a>
+        </div>
+    </div>
+
+</footer>
+
+<script>
+  function setCheckout(name, price) {
+    localStorage.setItem("watchName", name);
+    localStorage.setItem("watchPrice", price);
+  }
+</script>
+
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

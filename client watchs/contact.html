@@ -1,0 +1,404 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Us - Get in Touch</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="//cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="/cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css">
+    <link rel="stylesheet" href="css/contact.css">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+ <!-- NAVBAR -->
+  <nav class="navbar navbar-expand-lg navbar-light bg-white shadow-sm py-2">
+    <div class="container">
+      <!-- Brand / Logo -->
+      <a class="navbar-brand d-flex align-items-center gap-2" href="#">
+              <img src="https://www.creativefabrica.com/wp-content/uploads/2022/06/22/1655890122/WW-Logo-black-version-580x386.jpg" alt="Logo" class="brand-logo" />
+  
+        <span class="brand-text">WatchWave</span>
+      </a>
+
+      <!-- Toggler -->
+      <button class="navbar-toggler border-0" type="button" data-bs-toggle="collapse" data-bs-target="#mainNav"
+        aria-controls="mainNav" aria-expanded="false" aria-label="Toggle navigation">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+
+      <!-- Nav items -->
+      <div class="collapse navbar-collapse" id="mainNav">
+        <ul class="navbar-nav ms-auto align-items-lg-center">
+          <li class="nav-item">
+         <li class="nav-item">
+ <li class="nav-item">
+  <a class="nav-link px-3 me-3" href="index.html">Home</a>
+</li>
+
+
+        
+<li class="nav-item dropdown">
+  <div class="d-inline-flex align-items-center" style="gap: 4px;">
+    <a class="nav-link fw-semibold p-0" href="categories.html">Categories</a>
+    <a class="nav-link dropdown-toggle p-0" href="#" id="categoriesDropdown"
+       role="button" data-bs-toggle="dropdown" aria-expanded="false"
+       style="margin-left: -1px;"></a>
+  </div>
+
+  <ul class="dropdown-menu dropdown-menu-end" aria-labelledby="categoriesDropdown">
+    <li><a class="dropdown-item" href="menwatches.html">Men's Watches</a></li>
+    <li><a class="dropdown-item" href="women.html">Women's Watches</a></li>
+  </ul>
+</li>
+
+
+          <li class="nav-item">
+            <a class="nav-link px-3" href="about.html">About</a>
+          </li>
+
+             <li class="nav-item">
+            <a class="nav-link px-3" href="Faqs.html">FaQs</a>
+          </li>
+
+          <li class="nav-item">
+            <a class="nav-link px-3" href="contact.html">Contact</a>
+          </li>
+
+         
+         
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+    <!-- Header Section -->
+    <header class="contact-header">
+        <div class="header-content">
+            <div class="container">
+                <h1 class="display-4 fw-bold mb-3">Get In Touch With Us</h1>
+                <p class="lead mb-4">We'd love to hear from you. Let's start a conversation!</p>
+                <div class="d-flex justify-content-center gap-3">
+                    <span class="badge bg-light text-primary fs-6 py-2 px-3"><i class="fas fa-phone me-2"></i>+1 (555) 123-4567</span>
+                    <span class="badge bg-light text-primary fs-6 py-2 px-3"><i class="fas fa-envelope me-2"></i>info@company.com</span>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Contact Form Section -->
+    <section class="py-5">
+        <div class="container">
+            <div class="row justify-content-center">
+                <div class="col-12 col-lg-10">
+                    <div class="contact-card">
+                        <div class="row g-0">
+                            <div class="col-12 col-md-7">
+                                <div class="contact-form">
+                                    <h3 class="mb-4 text-center" style="color: var(--primary-blue);">Send Us a Message</h3>
+                                    
+                                    <form id="contactForm">
+                                        <div class="row">
+                                            <div class="col-12 col-md-6 mb-4">
+                                                <div class="floating-label">
+                                                    <input type="text" class="floating-input form-control animated-border" id="firstName" placeholder=" " required>
+                                                    <label class="floating-label-text">First Name</label>
+                                                </div>
+                                            </div>
+                                            <div class="col-12 col-md-6 mb-4">
+                                                <div class="floating-label">
+                                                    <input type="text" class="floating-input form-control animated-border" id="lastName" placeholder=" " required>
+                                                    <label class="floating-label-text">Last Name</label>
+                                                </div>
+                                            </div>
+                                        </div>
+                                        
+                                        <div class="mb-4">
+                                            <div class="floating-label">
+                                                <input type="email" class="floating-input form-control animated-border" id="email" placeholder=" " required>
+                                                <label class="floating-label-text">Email Address</label>
+                                            </div>
+                                        </div>
+                                        
+                                        <div class="mb-4">
+                                            <div class="floating-label">
+                                                <input type="tel" class="floating-input form-control animated-border" id="phone" placeholder=" ">
+                                                <label class="floating-label-text">Phone Number (Optional)</label>
+                                            </div>
+                                        </div>
+                                        
+                                        <div class="mb-4">
+                                            <div class="floating-label">
+                                                <textarea class="floating-input form-control animated-border" id="message" rows="4" placeholder=" " required></textarea>
+                                                <label class="floating-label-text">Your Message</label>
+                                            </div>
+                                        </div>
+                                        
+                                        <button type="submit" class="btn btn-primary w-100">
+                                            <i class="fas fa-paper-plane me-2"></i>Send Message
+                                        </button>
+                                    </form>
+                                </div>
+                            </div>
+                            
+                            <div class="col-12 col-md-5">
+                                <div class="contact-info">
+                                    <h3 class="mb-4">Contact Information</h3>
+                                    
+                                    <div class="info-item">
+                                        <div class="info-icon">
+                                            <i class="fas fa-map-marker-alt"></i>
+                                        </div>
+                                        <div class="info-content">
+                                            <h5>Our Location</h5>
+                                            <p>123 Business Avenue, Suite 100<br>New York, NY 10001</p>
+                                        </div>
+                                    </div>
+                                    
+                                    <div class="info-item">
+                                        <div class="info-icon">
+                                            <i class="fas fa-phone"></i>
+                                        </div>
+                                        <div class="info-content">
+                                            <h5>Phone Number</h5>
+                                            <p>+1 (555) 123-4567<br>+1 (555) 987-6543</p>
+                                        </div>
+                                    </div>
+                                    
+                                    <div class="info-item">
+                                        <div class="info-icon">
+                                            <i class="fas fa-envelope"></i>
+                                        </div>
+                                        <div class="info-content">
+                                            <h5>Email Address</h5>
+                                            <p>info@company.com<br>support@company.com</p>
+                                        </div>
+                                    </div>
+                                    
+                                    <div class="social-links">
+                                        <h5 class="mb-3">Follow Us</h5>
+                                        <a href="https://www.facebook.com/yourpage" class="social-link"><i class="fab fa-facebook-f"></i></a>
+                                        <a href="https://twitter.com/yourprofile" class="social-link"><i class="fab fa-twitter"></i></a>
+                                        <a href="https://www.instagram.com/yourprofile" class="social-link"><i class="fab fa-instagram"></i></a>
+                                        <a href="https://www.linkedin.com/in/yourprofile" class="social-link"><i class="fab fa-linkedin-in"></i></a>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Map Section -->
+            <div class="row justify-content-center mt-5">
+                <div class="col-12 col-lg-10">
+                    <div class="map-container">
+                        <div style="width: 100%; height: 400px; background: linear-gradient(135deg, #dbeafe, #93c5fd); display: flex; align-items: center; justify-content: center; color: var(--primary-blue);">
+                            <div class="text-center">
+                                <i class="fas fa-map-marked-alt" style="font-size: 48px; margin-bottom: 15px;"></i>
+                                <h4>Interactive Map Location</h4>
+                                
+                                <p>123 Business Avenue, New York, NY</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <script>
+        // Form submission handling
+        document.getElementById('contactForm').addEventListener('submit', function(e) {
+            e.preventDefault();
+            
+            // Simple form validation
+            const firstName = document.getElementById('firstName').value;
+            const email = document.getElementById('email').value;
+            const message = document.getElementById('message').value;
+            
+            if (!firstName || !email || !message) {
+                alert('Please fill in all required fields.');
+                return;
+            }
+            
+            // Email validation
+            const emailRegex = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
+            if (!emailRegex.test(email)) {
+                alert('Please enter a valid email address.');
+                return;
+            }
+            
+            // Simulate form submission
+            const submitBtn = this.querySelector('button[type="submit"]');
+            const originalText = submitBtn.innerHTML;
+            
+            submitBtn.disabled = true;
+            submitBtn.innerHTML = '<i class="fas fa-spinner fa-spin me-2"></i>Sending...';
+            
+            setTimeout(() => {
+                alert('Thank you for your message! We will get back to you soon.');
+                this.reset();
+                submitBtn.disabled = false;
+                submitBtn.innerHTML = originalText;
+            }, 2000);
+        });
+        
+        // Floating label functionality
+        const floatingInputs = document.querySelectorAll('.floating-input');
+        floatingInputs.forEach(input => {
+            // Initialize labels based on existing values
+            if (input.value) {
+                input.nextElementSibling.classList.add('active');
+            }
+            
+            input.addEventListener('focus', () => {
+                input.nextElementSibling.classList.add('active');
+            });
+            
+            input.addEventListener('blur', () => {
+                if (!input.value) {
+                    input.nextElementSibling.classList.remove('active');
+                }
+            });
+        });
+    </script>
+
+
+
+
+
+
+
+
+
+<script type="module">
+  import { initializeApp } from "https://www.gstatic.com/firebasejs/11.0.1/firebase-app.js";
+  import { getFirestore, collection, addDoc } from "https://www.gstatic.com/firebasejs/11.0.1/firebase-firestore.js";
+
+const firebaseConfig = {
+  apiKey: "AIzaSyDVeTosriw0TmbHKEqVGZ5nLgXsKoky-zI",
+  authDomain: "clientwebb.firebaseapp.com",
+  projectId: "clientwebb",
+  storageBucket: "clientwebb.firebasestorage.app",
+  messagingSenderId: "110199676063",
+  appId: "1:110199676063:web:41b05f3eedd3f2721696aa"
+};
+  const app = initializeApp(firebaseConfig);
+  const db = getFirestore(app);
+
+  // ✅ Contact Form Submit Event
+  document.getElementById("contactForm").addEventListener("submit", async (e) => {
+    e.preventDefault();
+
+    const firstName = document.getElementById("firstName").value.trim();
+    const lastName = document.getElementById("lastName").value.trim();
+    const email = document.getElementById("email").value.trim();
+    const phone = document.getElementById("phone").value.trim();
+    const message = document.getElementById("message").value.trim();
+
+    if (!firstName || !lastName || !email || !message) {
+      alert("⚠ Please fill all required fields!");
+      return;
+    }
+
+    try {
+      await addDoc(collection(db, "contacts"), {
+        firstName,
+        lastName,
+        email,
+        phone,
+        message,
+        date: new Date().toISOString()
+      });
+
+      alert("✅ Message sent successfully!");
+      document.getElementById("contactForm").reset();
+    } catch (error) {
+      console.error("❌ Error saving message:", error);
+      alert("❌ Something went wrong! Check console.");
+    }
+  });
+</script>
+<script type="module" src="app.js"></script>
+
+
+<!-- footer -->
+
+
+<footer class="site-footer">
+    <div class="footer-container">
+
+        <!-- Column 1: Top Brands -->
+        <div class="footer-column">
+           <h3>Top Brands</h3>
+            <ul>
+                <li><a href="#">Kenneth Cole</a></li>
+                <li><a href="#">Tommy Hilfiger</a></li>
+                <li><a href="#">Emporio Armani</a></li>
+                <li><a href="#">Fossil</a></li>
+                <li><a href="#">Michael Kors</a></li>
+                <li><a href="#">Coach New York</a></li>
+                <li><a href="#">Ferrari</a></li>
+                <li><a href="#">Ted Baker</a></li>
+                <li><a href="#">See All Brands</a></li>
+            </ul>
+        </div>
+
+        <!-- Column 2: Quick Links -->
+        <div class="footer-column">
+            <h3>Quick Links</h3>
+            <ul>
+                <li><a href="#">FAQ's</a></li>
+                <li><a href="#">Shop</a></li>
+                <li><a href="#">About</a></li>
+                <li><a href="#">Contact</a></li>
+                <li><a href="#">Privacy Policy</a></li>
+                <li><a href="#">Warranty Policy</a></li>
+                <li><a href="#">Track your order</a></li>
+                <li><a href="#">Terms & Conditions</a></li>
+                <li><a href="#">Returns & Exchanges Policy</a></li>
+            </ul>
+        </div>
+
+        <!-- Column 3: Signup for Newsletter -->
+        <div class="footer-column">
+            <h3>Signup for Newsletter</h3>
+            <form class="newsletter-form">
+                <input type="email" placeholder="Email Address" required>
+                <input type="text" placeholder="Full Name" required>
+                <button type="submit">SIGN UP</button>
+            </form>
+        </div>
+
+        <!-- Column 4: Contact Info -->
+        <div class="footer-column">
+            <h3>Contact Info!</h3>
+            <p><strong>Mobile:</strong> +1 (555) 123-4567<br>+1 (555) 987-6543</p>
+            <p><strong>Email:</strong> info@watchwave.pk</p>
+            <p><strong>Address:</strong>123 Business Avenue, Suite 100<br>New York, NY 10001</p>
+        </div>
+
+    </div>
+
+    <!-- Bottom Bar -->
+    <div class="footer-bottom">
+        <div class="whatsapp-icon">
+       <a href="https://www.whatsapp.com"><img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS_j6zKHu8BEYzvw9sK3O5kVj2jE5xA0NNdYw&s" alt="whatsapp-icon"></a>
+        </div>
+        <div class="copyright">
+            &copy; Copyright <strong>Watch Wave</strong> 2025 All Rights Reserved.
+        </div>
+        <div class="privacy-link">
+            <a href="#">Privacy & Terms</a>
+        </div>
+    </div>
+
+</footer>
+
+
+    
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

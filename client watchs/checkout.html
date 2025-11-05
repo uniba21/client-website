@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Checkout</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="css/checkout.css">
+</head>
+<body>
+  <div class="checkout-container">
+    <h2>Checkout</h2>
+    <form id="checkoutForm">
+      <div class="mb-3">
+        <label class="form-label">Full Name</label>
+        <input type="text" class="form-control" required>
+      </div>
+
+      <div class="mb-3">
+        <label class="form-label">Email</label>
+        <input type="email" class="form-control" required>
+      </div>
+
+      <div class="mb-3">
+        <label class="form-label">Phone Number</label>
+        <input type="tel" class="form-control" required>
+      </div>
+
+      <div class="mb-3">
+        <label class="form-label">Address</label>
+        <textarea class="form-control" rows="3" required></textarea>
+      </div>
+
+      <div class="mb-3">
+        <label class="form-label">Quantity</label>
+        <input type="number" id="quantity" class="form-control" value="1" min="1" onchange="updateTotal()">
+      </div>
+
+      <div class="mb-3">
+        <label class="form-label">Payment Method</label>
+        <select class="form-select" required>
+          <option value="">-- Select Payment Method --</option>
+          <option value="cod">Cash on Delivery</option>
+          <option value="card">Debit/Credit Card</option>
+          <option value="easypaisa">Easypaisa / JazzCash</option>
+        </select>
+      </div>
+
+      <div class="total-price">Total: ₹<span id="total">18999</span></div>
+
+      <button type="submit" class="btn btn-order mt-3">Place Order</button>
+    </form>
+  </div>
+
+<script type="module">
+  import { initializeApp } from "https://www.gstatic.com/firebasejs/11.0.1/firebase-app.js";
+  import { getFirestore, collection, addDoc } from "https://www.gstatic.com/firebasejs/11.0.1/firebase-firestore.js";
+
+const firebaseConfig = {
+  apiKey: "AIzaSyDVeTosriw0TmbHKEqVGZ5nLgXsKoky-zI",
+  authDomain: "clientwebb.firebaseapp.com",
+  projectId: "clientwebb",
+  storageBucket: "clientwebb.firebasestorage.app",
+  messagingSenderId: "110199676063",
+  appId: "1:110199676063:web:41b05f3eedd3f2721696aa"
+};
+
+  const app = initializeApp(firebaseConfig);
+  const db = getFirestore(app);
+
+  const watchName = localStorage.getItem("watchName") || "Selected Watch";
+  const basePrice = parseInt(localStorage.getItem("watchPrice")) || 18999;
+
+  // Show product name
+  const productTitle = document.createElement('h5');
+  productTitle.textContent = `🕒 You’re buying: ${watchName}`;
+  document.querySelector('.checkout-container h2').after(productTitle);
+
+  // Total update function
+  function updateTotal() {
+    const qty = parseInt(document.getElementById('quantity').value);
+    const totalAmount = basePrice * qty;
+    document.getElementById('total').innerText = totalAmount;
+    return totalAmount;
+  }
+
+  // Initialize total
+  document.getElementById('total').innerText = basePrice;
+
+  // Quantity change par total update karo
+  document.getElementById('quantity').addEventListener('input', updateTotal);
+
+  // Form submit handler
+  document.getElementById('checkoutForm').addEventListener('submit', async (e) => {
+    e.preventDefault();
+
+    const fullName = document.querySelector('input[type="text"]').value;
+    const email = document.querySelector('input[type="email"]').value;
+    const phone = document.querySelector('input[type="tel"]').value;
+    const address = document.querySelector('textarea').value;
+    const quantity = parseInt(document.getElementById('quantity').value);
+    const paymentMethod = document.querySelector('select').value;
+    const total = updateTotal(); 
+
+    try {
+      await addDoc(collection(db, "orders"), {
+        fullName,
+        email,
+        phone,
+        address,
+        quantity,
+        paymentMethod,
+        total,
+        product: watchName,
+        pricePerItem: basePrice,
+        date: new Date().toISOString()
+      });
+
+      alert(`✅ Order placed for ${quantity} × ${watchName} (Total ₹${total})!`);
+      localStorage.clear();
+      window.location.href = 'index.html';
+    } catch (error) {
+      console.error("Error adding document: ", error);
+      alert("❌ Kuch ghalti hui! Dobara try karo.");
+    }
+  });
+</script>
+
+
+</body>
+</html>

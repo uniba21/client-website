@@ -1,0 +1,64 @@
+ /* Completely isolated body */
+    .faqpage-body {
+      font-family: Arial, sans-serif;
+      background-color: #f2f2f2;
+      margin: 0;
+      padding: 100px 20px 50px 20px;
+      color: #000; /* black text */
+    }
+
+    /* Isolated container */
+    .faqpage-container {
+      max-width: 850px;
+      margin: 0 auto;
+      background-color: #fff;
+      padding: 40px;
+      border-radius: 12px;
+      box-shadow: 0 5px 20px rgba(0,0,0,0.1);
+    }
+
+    /* Page title */
+    .faqpage-title {
+      text-align: center;
+      font-size: 2rem;
+      font-weight: bold;
+      margin-bottom: 40px;
+      color: #000; /* black title */
+    }
+
+    /* Each FAQ item */
+    .faqpage-item {
+      margin-bottom: 25px;
+      border-left: 4px solid #000; /* black line */
+      padding-left: 15px;
+    }
+
+    /* Question */
+    .faqpage-question {
+      font-weight: 600;
+      color: #000; /* black question */
+      margin-bottom: 8px;
+      cursor: pointer;
+      position: relative;
+    }
+
+    .faqpage-question::after {
+      content: '+';
+      position: absolute;
+      right: 0;
+      font-size: 18px;
+      transition: transform 0.3s;
+      color: #000; /* black + sign */
+    }
+
+    .faqpage-question.active::after {
+      transform: rotate(45deg);
+    }
+
+    /* Answer */
+    .faqpage-answer {
+      display: none;
+      margin-left: 10px;
+      color: #000; /* black answer */
+      line-height: 1.6;
+    }

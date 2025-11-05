@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="css/FaQS.css">
+</head>
+<body>
+<!-- Google Fonts -->
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+<!-- Bootstrap 5 -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.5/font/bootstrap-icons.css">
+
+<!-- Custom CSS -->
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<!-- NAVBAR -->
+  <nav class="navbar navbar-expand-lg navbar-light bg-white shadow-sm py-2">
+    <div class="container">
+      <!-- Brand / Logo -->
+      <a class="navbar-brand d-flex align-items-center gap-2" href="#">
+                        <img src="https://www.creativefabrica.com/wp-content/uploads/2022/06/22/1655890122/WW-Logo-black-version-580x386.jpg" alt="Logo" class="brand-logo" />
+        <span class="brand-text">WatchWave</span>
+      </a>
+
+      <!-- Toggler -->
+      <button class="navbar-toggler border-0" type="button" data-bs-toggle="collapse" data-bs-target="#mainNav"
+        aria-controls="mainNav" aria-expanded="false" aria-label="Toggle navigation">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+
+      <!-- Nav items -->
+      <div class="collapse navbar-collapse" id="mainNav">
+        <ul class="navbar-nav ms-auto align-items-lg-center">
+          <li class="nav-item">
+         <li class="nav-item">
+ <li class="nav-item">
+  <a class="nav-link px-3 me-3" href="index.html">Home</a>
+</li>
+
+        
+<li class="nav-item dropdown">
+  <div class="d-inline-flex align-items-center" style="gap: 4px;">
+    <a class="nav-link fw-semibold p-0" href="categories.html">Categories</a>
+    <a class="nav-link dropdown-toggle p-0" href="#" id="categoriesDropdown"
+       role="button" data-bs-toggle="dropdown" aria-expanded="false"
+       style="margin-left: -1px;"></a>
+  </div>
+
+  <ul class="dropdown-menu dropdown-menu-end" aria-labelledby="categoriesDropdown">
+    <li><a class="dropdown-item" href="menwatches.html">Men's Watches</a></li>
+    <li><a class="dropdown-item" href="women.html">Women's Watches</a></li>
+  </ul>
+</li>
+          <li class="nav-item">
+            <a class="nav-link px-3" href="about.html">About</a>
+          </li>
+
+
+          <li class="nav-item">
+            <a class="nav-link px-3" href="Faqs.html">FaQs</a>
+          </li>
+
+          <li class="nav-item">
+            <a class="nav-link px-3" href="contact.html">Contact</a>
+          </li>   
+            </ul>
+      </div>
+    </div>
+  </nav>
+
+
+
+  <body class="faqpage-body">
+
+  <div class="faqpage-container">
+    <h1 class="faqpage-title">Frequently Asked Questions</h1>
+
+    <div class="faqpage-item">
+      <div class="faqpage-question">1. What is the return policy?</div>
+      <div class="faqpage-answer">You can return any product within 14 days of delivery for a full refund.</div>
+    </div>
+
+    <div class="faqpage-item">
+      <div class="faqpage-question">2. How long does shipping take?</div>
+      <div class="faqpage-answer">Standard shipping takes 5-7 business days, express shipping takes 2-3 business days.</div>
+    </div>
+
+    <div class="faqpage-item">
+      <div class="faqpage-question">3. Do you offer international shipping?</div>
+      <div class="faqpage-answer">Yes, we ship worldwide. Shipping costs may vary depending on the destination.</div>
+    </div>
+
+    <div class="faqpage-item">
+      <div class="faqpage-question">4. How can I track my order?</div>
+      <div class="faqpage-answer">Once shipped, you will receive a tracking number via email to monitor your order.</div>
+    </div>
+
+    <div class="faqpage-item">
+      <div class="faqpage-question">5. What payment methods do you accept?</div>
+      <div class="faqpage-answer">We accept credit/debit cards, PayPal, and cash on delivery for certain regions.</div>
+    </div>
+
+    <div class="faqpage-item">
+      <div class="faqpage-question">6. Can I change or cancel my order?</div>
+      <div class="faqpage-answer">Orders can be modified or cancelled within 2 hours of placement by contacting customer support.</div>
+    </div>
+
+    <div class="faqpage-item">
+      <div class="faqpage-question">7. Are your watches authentic?</div>
+      <div class="faqpage-answer">Yes, all watches sold on WatchWave are 100% authentic and sourced from authorized dealers.</div>
+    </div>
+
+    <div class="faqpage-item">
+      <div class="faqpage-question">8. How do I apply a discount code?</div>
+      <div class="faqpage-answer">You can enter your discount code during checkout in the promo code field.</div>
+    </div>
+
+    <div class="faqpage-item">
+      <div class="faqpage-question">9. Do you provide warranty?</div>
+      <div class="faqpage-answer">Yes, all watches come with a 1-year manufacturer warranty.</div>
+    </div>
+
+    <div class="faqpage-item">
+      <div class="faqpage-question">10. How do I contact customer support?</div>
+      <div class="faqpage-answer">You can contact us via email at support@watchwave.com or call our helpline at +123456789.</div>
+    </div>
+
+  </div>
+
+  <script>
+    const faqQuestions = document.querySelectorAll('.faqpage-question');
+    faqQuestions.forEach(q => {
+      q.addEventListener('click', () => {
+        q.classList.toggle('active');
+        const answer = q.nextElementSibling;
+        answer.style.display = answer.style.display === 'block' ? 'none' : 'block';
+      });
+    });
+  </script>
+</body>
+</html>
